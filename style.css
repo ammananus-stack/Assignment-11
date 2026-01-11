@@ -1,0 +1,118 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: black;
+}
+
+/* Section 1 */
+.color-demo {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 40px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.color-name {
+    background-color: red;
+}
+
+.hex {
+    background-color: #00ff00;
+}
+
+.short-hex {
+    background-color: #f0f;
+}
+
+.rgb {
+    background-color: rgb(255, 255, 0);
+    color: black;
+}
+
+.hsl {
+    background-color: hsl(200, 60%, 50%);
+}
+
+/* Section 2 */
+.banner {
+    height: 250px;
+    width: 100%;
+    background-image: url("https://picsum.photos/1200/600");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner h1 {
+    color: white;
+    font-size: 36px;
+    background-color: rgba(0,0,0,0.5);
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+/*  Section 3 */
+.card-section {
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+
+.profile-card {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    color: hsl(0, 0%, 95%);
+    text-align: center;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.profile-card h2 {
+    font-size: 28px;
+}
+
+.profile-card p {
+    font-size: 16px;
+}
+
+.profile-card button {
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: radial-gradient(circle, #ffdd00, #ff8800);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile-card button:hover {
+    opacity: 0.9;
+}
